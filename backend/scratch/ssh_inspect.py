@@ -1,6 +1,8 @@
 import paramiko
 import sys
 
+import utils.transport
+import utils.session
 sys.stdout.reconfigure(encoding='utf-8')
 
 ssh = paramiko.SSHClient()
